@@ -8,12 +8,12 @@ template_ref: aec7a6ce7bb38902c70641526f6611e27141784a
 # Those are all jobs that are just run once, not on all distributions and versions
 # format has to be distribution:version@arch
 targets:
-  coverage: fedora:43@x86_64
-  coverity: fedora:43@x86_64
-  static-scan: fedora:43@x86_64
-  pages: fedora:43@x86_64
-  downstream: fedora:43@x86_64
-  dist: fedora:43@x86_64
+  coverage: fedora:45@x86_64
+  coverity: fedora:45@x86_64
+  static-scan: fedora:45@x86_64
+  pages: fedora:45@x86_64
+  downstream: fedora:45@x86_64
+  dist: fedora:45@x86_64
 
 # Projects to trigger after a successful build
 # Format is name: gitlab project on this server
@@ -22,7 +22,7 @@ triggers:
 
 # Distribution configurations
 distributions:
-  fedora: [43]
+  fedora: [45]
 
 packages:
   fedora:

@@ -1,2 +1,2 @@
 variables:
-  FEDORA_BASE_TAG: "2026-04-08.2"
+  FEDORA_BASE_TAG: "2026-11-29.0"
